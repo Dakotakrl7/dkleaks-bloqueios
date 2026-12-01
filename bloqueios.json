@@ -1,8 +1,8 @@
 {
   "dados": {
     "versao": 1,
-    "seq": 47,
-    "gerado": "2026-11-30T19:56:02",
+    "seq": 48,
+    "gerado": "2026-11-30T21:55:26",
     "bloqueados": [
       {
         "id": "017EF3F69394EB32",
@@ -929,6 +929,10 @@
         "data": "2026-11-19"
       },
       {
+        "id": "C344CFC1DF5862A7",
+        "data": "2026-11-30"
+      },
+      {
         "id": "C44C7A01FE548C30",
         "data": "2026-11-19"
       },
@@ -1210,5 +1214,5 @@
       }
     ]
   },
-  "assinatura": "QwiSACIHVyyRxjCfW3nQ8QHzekGygCv-iBDM-tpqnQMcK30BP95W2QIUShEJrClzYJ6XhxTKCg_yvEkxrz_jAg"
+  "assinatura": "A4XB8jGcPxE7eZxT6osApmoQ970Qd0n9-acpXvX2mgcHhY8QrBVHVzquWVsw20VlQSOFoJiwg0iGd7CN3vj7DA"
 }
